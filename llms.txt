@@ -1,0 +1,38 @@
+# KeenSite
+
+> KeenSite is job-costing, field-reporting and equipment-tracking software for excavation, earthworks, piling, drilling and civil contractors in Canada (Saskatchewan and Alberta). It connects quotes, timesheets/daily tickets, crew WhatsApp messages and GPS/engine-hour data from equipment trackers to show, while a job is still active, where hours, materials, standby, delays and extras are drifting from the quote.
+
+KeenSite is based in Saskatoon, Saskatchewan (15 Innovation Blvd). Contact: colton@keensite.ca. Demos: https://keensite.ca/contact/
+
+## What KeenSite does
+
+- **Job cost tracking against the quote**: compares actual equipment hours, labour hours and materials to what was quoted, and flags overruns (e.g. "CAT 320: 31.4 of 28 quoted hours").
+- **Billable extras detection**: finds standby time, delays and scope changes in tickets and crew messages (e.g. "waiting on surveyor for 2 hours") so they can be billed.
+- **Document and message reading**: reads quotes, timesheets, daily tickets and WhatsApp messages and turns them into structured job data — no new app for the crew, no manual entry for the office.
+- **Verified timecards and LEM sheets**: GPS arrival/departure and engine hours are cross-checked against submitted timecards; discrepancies are flagged before payroll or billing.
+- **Automatic field reports and T&M billing records**: daily reports and billing-ready LEMs are pre-filled from verified site activity, backed by hardware data when a client disputes a ticket.
+- **Equipment maintenance**: service intervals by engine hours or kilometres, automatic maintenance tickets when service is due or overdue, QR-code issue reporting (no login for crew), and full per-machine service history with parts, suppliers and receipts.
+
+## Hardware
+
+- **GPS Tracker – Battery**: no wiring; detects engine hours via vibration; GPS; Bluetooth hub. For excavators, skid steers, rental equipment.
+- **GPS Tracker – Wired**: hardwired to vehicle power; GPS, engine hours, kilometres. For trucks and machines.
+- **Bluetooth Beacon Tag**: passive tag for attachments, trailers, light towers and generators; detected by nearby trackers.
+
+## Pricing (CAD)
+
+- Battery or Wired GPS tracker: $250 one-time + $30/device/month (GPS, engine hours, equipment activity, job verification, maintenance, job data).
+- Bluetooth Tag: $40 per tag, one-time, no monthly fee.
+- Early access pilot: run KeenSite free for 30 days across all active jobs, no long-term contract.
+
+## Who it's for
+
+Owners, GMs and office staff at contractors that run heavy equipment and bill time-and-materials (T&M) or against quotes — excavation, earthworks, piling, drilling, civil, and similar trades.
+
+## Pages
+
+- [Home](https://keensite.ca/): overview, how it works, pricing
+- [Products](https://keensite.ca/products/): GPS trackers, Bluetooth tags, timecards, field reports, billing records
+- [Our Story](https://keensite.ca/story/): why KeenSite was built
+- [Team](https://keensite.ca/team/): Colton Breitkreuz (CEO), Dylan Haussecker (CTO), Nathan Tsandelis (Software), Robert Ulmer (Hardware)
+- [Contact / Book a demo](https://keensite.ca/contact/)
